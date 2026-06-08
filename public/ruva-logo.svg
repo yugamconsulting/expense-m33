@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" fill="none">
+  <!--
+    RUVA brand mark — handwritten cursive "R"
+    Designed to match the official RUVA logo: flowing, elegant, modern
+    Colors: white on RUVA Navy #0F172A (default), or navy on white
+  -->
+  <g stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- The main cursive R: top loop + descending stroke + flowing tail -->
+    <path d="
+      M 56 88
+      C 50 64 64 38 88 32
+      C 112 26 136 36 142 56
+      C 145 72 132 84 116 86
+      C 100 88 88 82 80 72
+      C 76 80 72 92 70 106
+      C 68 122 70 138 74 148
+      C 76 152 80 154 84 152
+    " />
+
+    <!-- Decorative entry curl at top-left (the small loop start) -->
+    <path d="
+      M 56 88
+      C 48 84 40 84 38 90
+      C 37 94 39 97 44 96
+    " />
+
+    <!-- Flowing tail / leg of the R extending down-right -->
+    <path d="
+      M 116 86
+      C 124 92 132 102 140 114
+      C 148 126 156 138 162 146
+      C 165 150 168 152 170 152
+    " />
+  </g>
+</svg>
